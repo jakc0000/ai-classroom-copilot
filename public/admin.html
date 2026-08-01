@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>管理员 · AI Classroom Copilot</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>管理员</h1>
+          <p>管理用户、密码和积分。</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="logout-button" id="logoutBtn" type="button">退出登录</button>
+          <div class="user-pill" id="userPill" hidden>管理员: <strong id="currentUserName"></strong></div>
+          <div class="status" id="adminStatus">加载中...</div>
+        </div>
+      </header>
+
+      <nav class="page-tabs" aria-label="Main sections">
+        <a class="page-tab" href="/">课堂</a>
+        <a class="page-tab" href="/usage.html">积分用量</a>
+        <a class="page-tab active" href="/admin.html">管理员</a>
+      </nav>
+
+      <section class="admin-panel">
+        <h2>创建用户</h2>
+        <form id="createUserForm" class="admin-form">
+          <label>
+            用户名
+            <input id="newUsername" autocomplete="off" required />
+          </label>
+          <label>
+            密码
+            <input id="newPassword" type="password" autocomplete="new-password" required />
+          </label>
+          <label>
+            角色
+            <select id="newRole">
+              <option value="student">普通用户</option>
+              <option value="admin">管理员</option>
+            </select>
+          </label>
+          <label>
+            积分
+            <input id="newCredits" type="number" min="0" step="1" value="5000" />
+          </label>
+          <button type="submit">创建</button>
+        </form>
+      </section>
+
+      <section class="admin-panel">
+        <h2>用户列表</h2>
+        <div class="usage-table-wrap">
+          <table class="usage-table">
+            <thead>
+              <tr>
+                <th>用户名</th>
+                <th>角色</th>
+                <th>状态</th>
+                <th>积分</th>
+                <th>新密码</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="userRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>

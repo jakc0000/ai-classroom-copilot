@@ -1,0 +1,9 @@
+{
+  "tier": "budget",
+  "provider": "openai",
+  "model": "gpt-4.1-mini",
+  "max_tokens": 2000,
+  "cost_level": 1,
+  "speed": "fast",
+  "use_cases": ["daily_qa", "simple_explanation", "flashcard_feedback"]
+}

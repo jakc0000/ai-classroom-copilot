@@ -1,0 +1,2059 @@
+{
+  "schema_version": "automotive-kb-v1",
+  "title": "Automotive Knowledge Base V1",
+  "description": "Unified concept library for AUTO courses. Course numbers are learning-path tags, not separate knowledge silos.",
+  "course_tags": [
+    "AUTO106",
+    "AUTO151",
+    "AUTO137"
+  ],
+  "sources": {
+    "S1": {
+      "title": "OpenStax College Physics 2e, 20.1 Current",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+      "type": "open-textbook"
+    },
+    "S2": {
+      "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+      "type": "open-textbook"
+    },
+    "S3": {
+      "title": "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel",
+      "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+      "type": "open-textbook"
+    },
+    "S4": {
+      "title": "OpenStax College Physics 2e, 23.2 Faraday's Law of Induction: Lenz's Law",
+      "url": "https://openstax.org/books/college-physics-2e/pages/23-2-faradays-law-of-induction-lenzs-law",
+      "type": "open-textbook"
+    },
+    "S5": {
+      "title": "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body",
+      "url": "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body",
+      "type": "open-textbook"
+    },
+    "S6": {
+      "title": "OSHA eTool, Powered Industrial Trucks: Charging Batteries",
+      "url": "https://www.osha.gov/etools/powered-industrial-trucks/operating-the-forklift/charging-batteries",
+      "type": "public-safety-reference"
+    },
+    "S7": {
+      "title": "ASE Education Foundation Resources",
+      "url": "https://www.aseeducationfoundation.org/resources",
+      "type": "automotive-education-reference"
+    },
+    "S8": {
+      "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+      "url": "https://www.autoshop101.com/forms/h6.pdf",
+      "type": "manufacturer-training-mirror",
+      "note": "Mirror availability should be rechecked before treating as canonical."
+    },
+    "S9": {
+      "title": "DENSO Global, Automotive Service Parts and Accessories",
+      "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+      "type": "manufacturer-public-reference"
+    }
+  },
+  "concepts": [
+    {
+      "concept_id": "akb-kp-001-electric-current-is-charge-flow-rate",
+      "legacy_ids": {
+        "auto106": "KP-001"
+      },
+      "title": "Electric current is charge flow rate",
+      "summary": "Electric current is charge flow rate; high-current automotive loads include starter motors.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S1",
+          "title": "OpenStax College Physics 2e, 20.1 Current",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-001",
+          "front": "What is electric current?",
+          "back": "Electric current is the rate at which electric charge flows through a circuit.",
+          "sources": [
+            "S1"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-001",
+          "type": "multiple-choice",
+          "question": "Which statement best defines electric current?",
+          "choices": [
+            "Electrical pressure",
+            "Rate of charge flow",
+            "Opposition to current",
+            "A wiring diagram symbol"
+          ],
+          "answer": "Rate of charge flow",
+          "explanation": "Current is the rate at which charge flows through a circuit.",
+          "sources": [
+            "S1"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-002-conventional-current-is-positive-to-negative",
+      "legacy_ids": {
+        "auto106": "KP-002"
+      },
+      "title": "Conventional current is positive-to-negative",
+      "summary": "Conventional current is positive-to-negative; electron flow in metal conductors is opposite.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S1",
+          "title": "OpenStax College Physics 2e, 20.1 Current",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-003-voltage-is-electrical-potential-difference-supplied-by-sources-such-as-batteries",
+      "legacy_ids": {
+        "auto106": "KP-003"
+      },
+      "title": "Voltage is electrical potential difference supplied by sources such as batteries and generators",
+      "summary": "Voltage is electrical potential difference supplied by sources such as batteries and generators.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-004-resistance-opposes-current-flow-and-is-measured-in-ohms",
+      "legacy_ids": {
+        "auto106": "KP-004"
+      },
+      "title": "Resistance opposes current flow and is measured in ohms",
+      "summary": "Resistance opposes current flow and is measured in ohms.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": [
+        {
+          "id": "auto106-q-002",
+          "type": "short-answer",
+          "question": "Using Ohm's law, what current flows through a 6 ohm load connected to 12 volts?",
+          "answer": "2 A",
+          "explanation": "I = V / R. 12 V divided by 6 ohms equals 2 A.",
+          "sources": [
+            "S2"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-005-ohm-s-law-relates-voltage-current-and-resistance",
+      "legacy_ids": {
+        "auto106": "KP-005"
+      },
+      "title": "Ohm's law relates voltage, current, and resistance",
+      "summary": "Ohm's law relates voltage, current, and resistance: V = I x R.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-006-a-simple-circuit-needs-a-source-conductors-a-load-and-a-closed-path",
+      "legacy_ids": {
+        "auto106": "KP-006"
+      },
+      "title": "A simple circuit needs a source, conductors, a load, and a closed path",
+      "summary": "A simple circuit needs a source, conductors, a load, and a closed path.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S1",
+          "title": "OpenStax College Physics 2e, 20.1 Current",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-007-series-circuits-share-current",
+      "legacy_ids": {
+        "auto106": "KP-007"
+      },
+      "title": "Series circuits share current",
+      "summary": "Series circuits share current; parallel branches share voltage and divide current.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S3",
+          "title": "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel",
+          "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-005",
+          "front": "How do series and parallel circuits differ?",
+          "back": "Series components share current; parallel branches share voltage and divide current.",
+          "sources": [
+            "S3"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-008-voltage-drop-is-voltage-across-a-load-or-resistance-when-current-flows",
+      "legacy_ids": {
+        "auto106": "KP-008"
+      },
+      "title": "Voltage drop is voltage across a load or resistance when current flows",
+      "summary": "Voltage drop is voltage across a load or resistance when current flows.",
+      "category": "electrical_fundamentals",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-002",
+          "front": "What is the common Ohm's law relationship used in diagnostics?",
+          "back": "V = I x R, where voltage equals current multiplied by resistance.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "id": "auto106-fc-003",
+          "front": "What happens to current if voltage stays the same and resistance increases?",
+          "back": "Current decreases.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "id": "auto106-fc-004",
+          "front": "What is voltage drop?",
+          "back": "Voltage measured across a load or resistance while current flows.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-003",
+          "type": "multiple-choice",
+          "question": "In a parallel circuit, what is shared across branches?",
+          "choices": [
+            "Voltage",
+            "Current only",
+            "Resistance only",
+            "No electrical quantity"
+          ],
+          "answer": "Voltage",
+          "explanation": "Parallel branches share the same voltage while current divides among branches.",
+          "sources": [
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-009-wiring-diagrams-represent-circuit-parts-such-as-sources-conductors-loads-grounds",
+      "legacy_ids": {
+        "auto106": "KP-009"
+      },
+      "title": "Wiring diagrams represent circuit parts such as sources, conductors, loads, grounds, switches, fuses, relays, and connectors",
+      "summary": "Wiring diagrams represent circuit parts such as sources, conductors, loads, grounds, switches, fuses, relays, and connectors.",
+      "category": "symbols_and_circuit_diagrams",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-010-diagram-diagnosis-starts-by-locating-power-supply-ground-path-protection-control",
+      "legacy_ids": {
+        "auto106": "KP-010"
+      },
+      "title": "Diagram diagnosis starts by locating power supply, ground path, protection, control device, and load",
+      "summary": "Diagram diagnosis starts by locating power supply, ground path, protection, control device, and load.",
+      "category": "symbols_and_circuit_diagrams",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-006",
+          "front": "What should you identify first when reading an automotive wiring diagram?",
+          "back": "Identify the power source, ground path, protection, control device, and load.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-004",
+          "type": "multiple-choice",
+          "question": "Which group should be identified when tracing a diagram?",
+          "choices": [
+            "Power, ground, protection, control, and load",
+            "Paint code and tire size",
+            "Oil level and coolant level",
+            "VIN only"
+          ],
+          "answer": "Power, ground, protection, control, and load",
+          "explanation": "Diagram-based electrical diagnosis depends on understanding the complete source-to-ground path.",
+          "sources": [
+            "S8"
+          ]
+        },
+        {
+          "id": "auto106-q-025",
+          "type": "short-answer",
+          "question": "Why should expected readings be determined from the diagram before probing?",
+          "answer": "So the technician knows what voltage, ground, or control state should be present at each test point.",
+          "explanation": "Diagram reading turns random probing into targeted testing.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-011-series-parallel-understanding-is-required-to-predict-voltage-and-current-behavio",
+      "legacy_ids": {
+        "auto106": "KP-011"
+      },
+      "title": "Series/parallel understanding is required to predict voltage and current behavior in diagram branches",
+      "summary": "Series/parallel understanding is required to predict voltage and current behavior in diagram branches.",
+      "category": "symbols_and_circuit_diagrams",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S3",
+          "title": "OpenStax College Physics 2e, 21.1 Resistors in Series and Parallel",
+          "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-008",
+          "front": "Why does series/parallel knowledge matter when reading diagrams?",
+          "back": "It helps predict expected voltage and current behavior in branches and loads.",
+          "sources": [
+            "S3",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-012-connector-and-splice-locations-matter-because-faults-often-occur-at-connection-p",
+      "legacy_ids": {
+        "auto106": "KP-012"
+      },
+      "title": "Connector and splice locations matter because faults often occur at connection points, grounds, or harness damage",
+      "summary": "Connector and splice locations matter because faults often occur at connection points, grounds, or harness damage.",
+      "category": "symbols_and_circuit_diagrams",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-007",
+          "front": "Why are connectors and splices important in electrical diagnosis?",
+          "back": "They are common fault points for opens, corrosion, loose terminals, and unwanted resistance.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-005",
+          "type": "multiple-choice",
+          "question": "Why are connectors important fault locations?",
+          "choices": [
+            "They never fail",
+            "They can develop opens, corrosion, loose terminals, or unwanted resistance",
+            "They remove the need for grounds",
+            "They are only cosmetic"
+          ],
+          "answer": "They can develop opens, corrosion, loose terminals, or unwanted resistance",
+          "explanation": "Connection points are common places for electrical faults.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-013-a-vehicle-battery-acts-as-a-voltage-source-for-the-electrical-system-when-the-en",
+      "legacy_ids": {
+        "auto106": "KP-013"
+      },
+      "title": "A vehicle battery acts as a voltage source for the electrical system when the engine is off and during starting",
+      "summary": "A vehicle battery acts as a voltage source for the electrical system when the engine is off and during starting.",
+      "category": "batteries",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-009",
+          "front": "What role does the battery serve with the engine off?",
+          "back": "It acts as the electrical voltage source for vehicle loads and starting.",
+          "sources": [
+            "S2"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-014-battery-testing-should-distinguish-open-circuit-voltage-loaded-voltage-connectio",
+      "legacy_ids": {
+        "auto106": "KP-014"
+      },
+      "title": "Battery testing should distinguish open-circuit voltage, loaded voltage, connection condition, and charging-system support",
+      "summary": "Battery testing should distinguish open-circuit voltage, loaded voltage, connection condition, and charging-system support.",
+      "category": "batteries",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-015-battery-terminals-cables-and-grounds-can-cause-high-resistance-faults-that-mimic",
+      "legacy_ids": {
+        "auto106": "KP-015"
+      },
+      "title": "Battery terminals, cables, and grounds can cause high-resistance faults that mimic weak battery symptoms",
+      "summary": "Battery terminals, cables, and grounds can cause high-resistance faults that mimic weak battery symptoms.",
+      "category": "batteries",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-010",
+          "front": "Why can corroded battery terminals cause a no-crank symptom?",
+          "back": "They add unwanted resistance and voltage drop in the high-current starting path.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-006",
+          "type": "multiple-choice",
+          "question": "A corroded battery terminal can cause a no-crank condition mainly because it:",
+          "choices": [
+            "Adds unwanted resistance",
+            "Raises fuel pressure",
+            "Improves charging",
+            "Eliminates voltage drop"
+          ],
+          "answer": "Adds unwanted resistance",
+          "explanation": "Unwanted resistance in a high-current path causes voltage drop and can prevent normal starter operation.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-016-battery-charging-creates-safety-concerns-including-acid-exposure-gas-ignition-so",
+      "legacy_ids": {
+        "auto106": "KP-016"
+      },
+      "title": "Battery charging creates safety concerns including acid exposure, gas, ignition sources, and need for ventilation/PPE",
+      "summary": "Battery charging creates safety concerns including acid exposure, gas, ignition sources, and need for ventilation/PPE.",
+      "category": "batteries",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S6",
+          "title": "OSHA eTool, Powered Industrial Trucks: Charging Batteries",
+          "url": "https://www.osha.gov/etools/powered-industrial-trucks/operating-the-forklift/charging-batteries",
+          "type": "public-safety-reference"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-011",
+          "front": "Name two battery charging safety concerns.",
+          "back": "Acid exposure and gas/ignition-source hazards; ventilation and PPE are needed.",
+          "sources": [
+            "S6"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-007",
+          "type": "multiple-choice",
+          "question": "Which item is a battery charging safety concern?",
+          "choices": [
+            "Ventilation and ignition-source control",
+            "Using a larger fuse each time",
+            "Leaning over the battery during charging",
+            "Bypassing PPE"
+          ],
+          "answer": "Ventilation and ignition-source control",
+          "explanation": "Battery charging procedures require attention to gas, acid, ventilation, ignition sources, and PPE.",
+          "sources": [
+            "S6"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-017-electrical-safety-around-batteries-includes-avoiding-short-circuits-across-termi",
+      "legacy_ids": {
+        "auto106": "KP-017"
+      },
+      "title": "Electrical safety around batteries includes avoiding short circuits across terminals and using insulated, appropriate tools",
+      "summary": "Electrical safety around batteries includes avoiding short circuits across terminals and using insulated, appropriate tools.",
+      "category": "batteries",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals"
+      ],
+      "source_links": [
+        {
+          "source_id": "S5",
+          "title": "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S6",
+          "title": "OSHA eTool, Powered Industrial Trucks: Charging Batteries",
+          "url": "https://www.osha.gov/etools/powered-industrial-trucks/operating-the-forklift/charging-batteries",
+          "type": "public-safety-reference"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-018-starting-systems-combine-battery-power-high-current-cables-control-circuits-rela",
+      "legacy_ids": {
+        "auto106": "KP-018"
+      },
+      "title": "Starting systems combine battery power, high-current cables, control circuits, relay/solenoid action, and the starter motor",
+      "summary": "Starting systems combine battery power, high-current cables, control circuits, relay/solenoid action, and the starter motor.",
+      "category": "starting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        },
+        {
+          "source_id": "S9",
+          "title": "DENSO Global, Automotive Service Parts and Accessories",
+          "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+          "type": "manufacturer-public-reference"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-019-the-starter-motor-is-a-high-current-load",
+      "legacy_ids": {
+        "auto106": "KP-019"
+      },
+      "title": "The starter motor is a high-current load",
+      "summary": "The starter motor is a high-current load; voltage drop on battery cables and grounds can prevent normal cranking.",
+      "category": "starting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S1",
+          "title": "OpenStax College Physics 2e, 20.1 Current",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-1-current",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": [
+        {
+          "id": "auto106-q-008",
+          "type": "multiple-choice",
+          "question": "A starter motor is best described as:",
+          "choices": [
+            "A high-current load",
+            "A low-current signal lamp",
+            "A voltage regulator",
+            "A fuse only"
+          ],
+          "answer": "A high-current load",
+          "explanation": "Starter motors require high current to crank the engine.",
+          "sources": [
+            "S1",
+            "S8",
+            "S9"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-020-the-control-side-of-a-start-circuit-can-include-ignition-switch-start-command-re",
+      "legacy_ids": {
+        "auto106": "KP-020"
+      },
+      "title": "The control side of a start circuit can include ignition switch/start command, relay, park/neutral or clutch input, and solenoid terminal",
+      "summary": "The control side of a start circuit can include ignition switch/start command, relay, park/neutral or clutch input, and solenoid terminal.",
+      "category": "starting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-012",
+          "front": "What are the two broad sides of a starter circuit?",
+          "back": "The high-current motor path and the lower-current control/command path.",
+          "sources": [
+            "S8",
+            "S9"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-021-a-no-crank-diagnosis-should-separate-battery-condition-main-current-path-control",
+      "legacy_ids": {
+        "auto106": "KP-021"
+      },
+      "title": "A no-crank diagnosis should separate battery condition, main current path, control circuit, starter assembly, and mechanical engine load",
+      "summary": "A no-crank diagnosis should separate battery condition, main current path, control circuit, starter assembly, and mechanical engine load.",
+      "category": "starting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-013",
+          "front": "Why is voltage-drop testing useful on starter cables?",
+          "back": "It can reveal unwanted resistance while the circuit is loaded during cranking.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        },
+        {
+          "id": "auto106-fc-014",
+          "front": "What should a no-crank diagnosis separate?",
+          "back": "Battery condition, high-current path, control circuit, starter assembly, and mechanical engine load.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-009",
+          "type": "multiple-choice",
+          "question": "A good no-crank diagnostic split includes:",
+          "choices": [
+            "Battery, high-current path, control circuit, starter, and mechanical load",
+            "Only replacing the starter first",
+            "Only checking the radio",
+            "Only checking tire pressure"
+          ],
+          "answer": "Battery, high-current path, control circuit, starter, and mechanical load",
+          "explanation": "Separating these areas prevents guessing and isolates the fault path.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-022-alternators-use-electromagnetic-induction-to-generate-electrical-output-while-dr",
+      "legacy_ids": {
+        "auto106": "KP-022"
+      },
+      "title": "Alternators use electromagnetic induction to generate electrical output while driven by the engine",
+      "summary": "Alternators use electromagnetic induction to generate electrical output while driven by the engine.",
+      "category": "charging_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S4",
+          "title": "OpenStax College Physics 2e, 23.2 Faraday's Law of Induction: Lenz's Law",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-2-faradays-law-of-induction-lenzs-law",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S9",
+          "title": "DENSO Global, Automotive Service Parts and Accessories",
+          "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+          "type": "manufacturer-public-reference"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-015",
+          "front": "What physical principle supports alternator operation?",
+          "back": "Electromagnetic induction.",
+          "sources": [
+            "S4",
+            "S9"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-010",
+          "type": "multiple-choice",
+          "question": "Which principle explains alternator output?",
+          "choices": [
+            "Electromagnetic induction",
+            "Hydraulic pressure",
+            "Friction alone",
+            "Static tire balance"
+          ],
+          "answer": "Electromagnetic induction",
+          "explanation": "Alternators rely on induction to generate electrical output.",
+          "sources": [
+            "S4",
+            "S9"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-023-a-charging-system-includes-alternator-generator-regulator-control-belt-mechanica",
+      "legacy_ids": {
+        "auto106": "KP-023"
+      },
+      "title": "A charging system includes alternator/generator, regulator control, belt/mechanical drive, wiring, grounds, and battery",
+      "summary": "A charging system includes alternator/generator, regulator control, belt/mechanical drive, wiring, grounds, and battery.",
+      "category": "charging_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        },
+        {
+          "source_id": "S9",
+          "title": "DENSO Global, Automotive Service Parts and Accessories",
+          "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+          "type": "manufacturer-public-reference"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-016",
+          "front": "What major parts belong in a charging-system check?",
+          "back": "Alternator, regulator/control, belt drive, wiring, grounds, and battery.",
+          "sources": [
+            "S8",
+            "S9"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-024-charging-diagnosis-should-compare-battery-voltage-engine-off-and-engine-running-",
+      "legacy_ids": {
+        "auto106": "KP-024"
+      },
+      "title": "Charging diagnosis should compare battery voltage engine-off and engine-running, then inspect belt, connections, grounds, and control circuits",
+      "summary": "Charging diagnosis should compare battery voltage engine-off and engine-running, then inspect belt, connections, grounds, and control circuits.",
+      "category": "charging_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-017",
+          "front": "Why compare battery voltage engine-off and engine-running?",
+          "back": "The comparison helps determine whether the charging system is raising system voltage as expected.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-025-low-charging-voltage-can-be-caused-by-alternator-output-faults-belt-drive-issues",
+      "legacy_ids": {
+        "auto106": "KP-025"
+      },
+      "title": "Low charging voltage can be caused by alternator output faults, belt drive issues, wiring resistance, bad grounds, or battery problems",
+      "summary": "Low charging voltage can be caused by alternator output faults, belt drive issues, wiring resistance, bad grounds, or battery problems.",
+      "category": "charging_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "batteries"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": [
+        {
+          "id": "auto106-q-011",
+          "type": "multiple-choice",
+          "question": "Which item belongs in a charging-system check?",
+          "choices": [
+            "Belt drive and wiring/grounds",
+            "Only spark plug gap",
+            "Only brake pad thickness",
+            "Only coolant color"
+          ],
+          "answer": "Belt drive and wiring/grounds",
+          "explanation": "Charging faults may involve alternator output, regulation, drive belt, wiring, grounds, or battery condition.",
+          "sources": [
+            "S8",
+            "S9"
+          ]
+        },
+        {
+          "id": "auto106-q-023",
+          "type": "short-answer",
+          "question": "Name two non-alternator causes of low charging voltage.",
+          "answer": "Examples: slipping/broken belt, poor wiring connection, bad ground, weak battery, control circuit problem.",
+          "explanation": "Charging output depends on the whole system, not only the alternator.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-026-ignition-systems-use-electromagnetic-induction-in-coils-transformers-to-create-h",
+      "legacy_ids": {
+        "auto106": "KP-026"
+      },
+      "title": "Ignition systems use electromagnetic induction in coils/transformers to create high voltage for spark",
+      "summary": "Ignition systems use electromagnetic induction in coils/transformers to create high voltage for spark.",
+      "category": "ignition_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "electromagnetic-induction"
+      ],
+      "source_links": [
+        {
+          "source_id": "S4",
+          "title": "OpenStax College Physics 2e, 23.2 Faraday's Law of Induction: Lenz's Law",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-2-faradays-law-of-induction-lenzs-law",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S9",
+          "title": "DENSO Global, Automotive Service Parts and Accessories",
+          "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+          "type": "manufacturer-public-reference"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-018",
+          "front": "How does an ignition coil create high voltage?",
+          "back": "It uses electromagnetic induction in a coil/transformer arrangement.",
+          "sources": [
+            "S4",
+            "S9"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-012",
+          "type": "multiple-choice",
+          "question": "An ignition coil creates high voltage mainly through:",
+          "choices": [
+            "Electromagnetic induction",
+            "Battery acid reaction alone",
+            "Tire rotation",
+            "Fuse melting"
+          ],
+          "answer": "Electromagnetic induction",
+          "explanation": "Ignition coils use induction/transformer action to create high voltage for spark.",
+          "sources": [
+            "S4",
+            "S9"
+          ]
+        },
+        {
+          "id": "auto106-q-013",
+          "type": "multiple-choice",
+          "question": "Which side of an ignition system carries high voltage to the spark plug?",
+          "choices": [
+            "Secondary circuit",
+            "Primary control circuit",
+            "Ground strap only",
+            "Fuel injector circuit"
+          ],
+          "answer": "Secondary circuit",
+          "explanation": "The secondary circuit is the high-voltage side that delivers spark energy.",
+          "sources": [
+            "S4",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-027-ignition-primary-circuits-are-lower-voltage-control-circuits",
+      "legacy_ids": {
+        "auto106": "KP-027"
+      },
+      "title": "Ignition primary circuits are lower-voltage control circuits",
+      "summary": "Ignition primary circuits are lower-voltage control circuits; secondary circuits carry high voltage to spark plugs.",
+      "category": "ignition_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "electromagnetic-induction"
+      ],
+      "source_links": [
+        {
+          "source_id": "S4",
+          "title": "OpenStax College Physics 2e, 23.2 Faraday's Law of Induction: Lenz's Law",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-2-faradays-law-of-induction-lenzs-law",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-019",
+          "front": "What is the difference between ignition primary and secondary circuits?",
+          "back": "Primary circuits are lower-voltage control circuits; secondary circuits carry high voltage to the spark plug.",
+          "sources": [
+            "S4",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-028-ignition-faults-can-come-from-power-ground-control-issues-coil-faults-plug-wire-",
+      "legacy_ids": {
+        "auto106": "KP-028"
+      },
+      "title": "Ignition faults can come from power/ground/control issues, coil faults, plug/wire/boot problems, or sensor/control inputs",
+      "summary": "Ignition faults can come from power/ground/control issues, coil faults, plug/wire/boot problems, or sensor/control inputs.",
+      "category": "ignition_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "electromagnetic-induction"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        },
+        {
+          "source_id": "S9",
+          "title": "DENSO Global, Automotive Service Parts and Accessories",
+          "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+          "type": "manufacturer-public-reference"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-029-lighting-circuits-are-practical-examples-of-source-load-ground-paths-and-voltage",
+      "legacy_ids": {
+        "auto106": "KP-029"
+      },
+      "title": "Lighting circuits are practical examples of source-load-ground paths and voltage drop across a load",
+      "summary": "Lighting circuits are practical examples of source-load-ground paths and voltage drop across a load.",
+      "category": "lighting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "symbols-and-circuit-diagrams"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-020",
+          "front": "Why are lighting circuits useful for learning electrical diagnosis?",
+          "back": "They clearly show source, protection, control, load, and ground paths.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-024",
+          "type": "short-answer",
+          "question": "A headlamp has battery voltage on the power side but does not light. Name one next check.",
+          "answer": "Check the ground path, connector/terminal condition, bulb/load, or control side depending on the diagram.",
+          "explanation": "A complete lighting diagnosis checks source, load, control, connector, and ground paths.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-030-fuses-protect-circuits-from-excessive-current",
+      "legacy_ids": {
+        "auto106": "KP-030"
+      },
+      "title": "Fuses protect circuits from excessive current",
+      "summary": "Fuses protect circuits from excessive current; repeated fuse failure suggests a fault that must be isolated before replacing again.",
+      "category": "lighting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "symbols-and-circuit-diagrams"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-021",
+          "front": "What does repeated fuse failure suggest?",
+          "back": "A fault such as a short or excessive current condition that should be isolated before replacing the fuse again.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-015",
+          "type": "multiple-choice",
+          "question": "A fuse that repeatedly opens most likely indicates:",
+          "choices": [
+            "A fault that must be isolated",
+            "That larger fuses should be installed",
+            "That the circuit is perfect",
+            "That no current flows"
+          ],
+          "answer": "A fault that must be isolated",
+          "explanation": "Repeated fuse failure suggests excessive current or a short that should be diagnosed.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-031-lighting-faults-are-diagnosed-by-checking-power-supply-ground-integrity-switch-r",
+      "legacy_ids": {
+        "auto106": "KP-031"
+      },
+      "title": "Lighting faults are diagnosed by checking power supply, ground integrity, switch/relay/module control, connector condition, and the lamp/load",
+      "summary": "Lighting faults are diagnosed by checking power supply, ground integrity, switch/relay/module control, connector condition, and the lamp/load.",
+      "category": "lighting_systems",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "symbols-and-circuit-diagrams"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        },
+        {
+          "source_id": "S9",
+          "title": "DENSO Global, Automotive Service Parts and Accessories",
+          "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/",
+          "type": "manufacturer-public-reference"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": [
+        {
+          "id": "auto106-q-014",
+          "type": "multiple-choice",
+          "question": "A basic headlamp diagnosis should check:",
+          "choices": [
+            "Power, control, load, and ground",
+            "Only the radio antenna",
+            "Only engine oil",
+            "Only tire pressure"
+          ],
+          "answer": "Power, control, load, and ground",
+          "explanation": "Lighting circuits follow source-load-ground logic and may include fuses, switches, relays, or modules.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-032-a-digital-multimeter-can-measure-voltage-and-resistance",
+      "legacy_ids": {
+        "auto106": "KP-032"
+      },
+      "title": "A digital multimeter can measure voltage and resistance",
+      "summary": "A digital multimeter can measure voltage and resistance; resistance checks should be performed on de-energized circuits.",
+      "category": "automotive_electrical_tools",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S5",
+          "title": "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-033-voltage-drop-testing-checks-a-circuit-under-load-and-is-useful-for-finding-unwan",
+      "legacy_ids": {
+        "auto106": "KP-033"
+      },
+      "title": "Voltage-drop testing checks a circuit under load and is useful for finding unwanted resistance",
+      "summary": "Voltage-drop testing checks a circuit under load and is useful for finding unwanted resistance.",
+      "category": "automotive_electrical_tools",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-023",
+          "front": "What is a key advantage of voltage-drop testing?",
+          "back": "It tests the circuit while current flows, making unwanted resistance easier to find.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-016",
+          "type": "multiple-choice",
+          "question": "Resistance checks should generally be performed on:",
+          "choices": [
+            "De-energized circuits",
+            "Live airbag circuits without procedure",
+            "Circuits with unknown voltage applied",
+            "Battery terminals shorted together"
+          ],
+          "answer": "De-energized circuits",
+          "explanation": "Ohmmeter use on powered circuits can damage the meter and produce misleading results.",
+          "sources": [
+            "S2",
+            "S5",
+            "S8"
+          ]
+        },
+        {
+          "id": "auto106-q-017",
+          "type": "multiple-choice",
+          "question": "Voltage-drop testing is most useful because it:",
+          "choices": [
+            "Tests under load",
+            "Requires no current flow",
+            "Bypasses all safety steps",
+            "Only works on tires"
+          ],
+          "answer": "Tests under load",
+          "explanation": "Unwanted resistance may only show meaningful voltage drop while current is flowing.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-034-test-lights-can-show-available-current-path-but-can-also-load-a-circuit",
+      "legacy_ids": {
+        "auto106": "KP-034"
+      },
+      "title": "Test lights can show available current path but can also load a circuit",
+      "summary": "Test lights can show available current path but can also load a circuit; choose tool type based on circuit sensitivity.",
+      "category": "automotive_electrical_tools",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-035-fused-jumper-wires-and-backprobing-require-care-to-avoid-short-circuits-terminal",
+      "legacy_ids": {
+        "auto106": "KP-035"
+      },
+      "title": "Fused jumper wires and backprobing require care to avoid short circuits, terminal damage, and module damage",
+      "summary": "Fused jumper wires and backprobing require care to avoid short circuits, terminal damage, and module damage.",
+      "category": "automotive_electrical_tools",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-fundamentals",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S5",
+          "title": "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-022",
+          "front": "When should resistance checks generally be made?",
+          "back": "On de-energized circuits, to avoid meter damage and misleading readings.",
+          "sources": [
+            "S2",
+            "S5",
+            "S8"
+          ]
+        },
+        {
+          "id": "auto106-fc-024",
+          "front": "Why should fused jumper wires be used carefully?",
+          "back": "They can bypass controls; fusing and diagram understanding reduce short-circuit and module-damage risk.",
+          "sources": [
+            "S5",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-022",
+          "type": "short-answer",
+          "question": "Name one reason to use a fused jumper wire instead of an unfused jumper.",
+          "answer": "The fuse limits current if a short or wrong connection occurs.",
+          "explanation": "Fused jumpers help reduce damage risk during controlled bypass testing.",
+          "sources": [
+            "S5",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-036-verify-the-customer-concern-before-testing",
+      "legacy_ids": {
+        "auto106": "KP-036"
+      },
+      "title": "Verify the customer concern before testing",
+      "summary": "Verify the customer concern before testing; do not diagnose a system state that has not been reproduced.",
+      "category": "diagnostic_procedures",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-tools",
+        "symbols-and-circuit-diagrams",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-025",
+          "front": "What is the first step in a sound diagnostic procedure?",
+          "back": "Verify the customer concern or symptom.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-018",
+          "type": "multiple-choice",
+          "question": "What should happen before diagnosing an electrical complaint?",
+          "choices": [
+            "Verify the concern",
+            "Replace every module",
+            "Install larger fuses",
+            "Ignore the wiring diagram"
+          ],
+          "answer": "Verify the concern",
+          "explanation": "A diagnostic process starts by confirming the symptom and conditions.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-037-read-the-wiring-diagram-before-probing-so-expected-voltage-ground-and-control-st",
+      "legacy_ids": {
+        "auto106": "KP-037"
+      },
+      "title": "Read the wiring diagram before probing so expected voltage, ground, and control states are known",
+      "summary": "Read the wiring diagram before probing so expected voltage, ground, and control states are known.",
+      "category": "diagnostic_procedures",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-tools",
+        "symbols-and-circuit-diagrams",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-026",
+          "front": "Why should you read the diagram before probing?",
+          "back": "To know expected power, ground, control, and load states before choosing tests.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-038-test-under-the-same-conditions-as-the-fault-when-possible-because-intermittent-a",
+      "legacy_ids": {
+        "auto106": "KP-038"
+      },
+      "title": "Test under the same conditions as the fault when possible because intermittent and load-related faults may disappear unloaded",
+      "summary": "Test under the same conditions as the fault when possible because intermittent and load-related faults may disappear unloaded.",
+      "category": "diagnostic_procedures",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-tools",
+        "symbols-and-circuit-diagrams",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S2",
+          "title": "OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-027",
+          "front": "Why test a circuit under load?",
+          "back": "Some high-resistance faults only appear when current is flowing.",
+          "sources": [
+            "S2",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-039-confirm-the-repair-by-retesting-the-original-symptom-and-the-measured-fault-poin",
+      "legacy_ids": {
+        "auto106": "KP-039"
+      },
+      "title": "Confirm the repair by retesting the original symptom and the measured fault point",
+      "summary": "Confirm the repair by retesting the original symptom and the measured fault point.",
+      "category": "diagnostic_procedures",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [
+        "automotive-electrical-tools",
+        "symbols-and-circuit-diagrams",
+        "safety"
+      ],
+      "source_links": [
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": [
+        {
+          "id": "auto106-q-019",
+          "type": "multiple-choice",
+          "question": "Why confirm the repair?",
+          "choices": [
+            "To prove the original symptom and measured fault are corrected",
+            "To skip testing",
+            "To erase unrelated history",
+            "To avoid using a diagram"
+          ],
+          "answer": "To prove the original symptom and measured fault are corrected",
+          "explanation": "A repair is not complete until the concern is retested and the fault is gone.",
+          "sources": [
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-040-electrical-hazards-increase-with-current-path-through-the-body",
+      "legacy_ids": {
+        "auto106": "KP-040"
+      },
+      "title": "Electrical hazards increase with current path through the body",
+      "summary": "Electrical hazards increase with current path through the body; safe work practices reduce exposure.",
+      "category": "safety",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S5",
+          "title": "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body",
+          "type": "open-textbook"
+        }
+      ],
+      "flashcards": [],
+      "quiz_items": [
+        {
+          "id": "auto106-q-021",
+          "type": "multiple-choice",
+          "question": "Why can a short circuit be dangerous?",
+          "choices": [
+            "It can allow excessive current and heat/arcing",
+            "It always lowers current to zero safely",
+            "It improves module protection",
+            "It removes battery hazards"
+          ],
+          "answer": "It can allow excessive current and heat/arcing",
+          "explanation": "Low-resistance unintended paths can create high current and safety hazards.",
+          "sources": [
+            "S5",
+            "S8"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-041-battery-charging-areas-need-ventilation-and-ignition-source-control-due-to-gas-a",
+      "legacy_ids": {
+        "auto106": "KP-041"
+      },
+      "title": "Battery charging areas need ventilation and ignition-source control due to gas and acid hazards",
+      "summary": "Battery charging areas need ventilation and ignition-source control due to gas and acid hazards.",
+      "category": "safety",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S6",
+          "title": "OSHA eTool, Powered Industrial Trucks: Charging Batteries",
+          "url": "https://www.osha.gov/etools/powered-industrial-trucks/operating-the-forklift/charging-batteries",
+          "type": "public-safety-reference"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-028",
+          "front": "Why is battery charging ventilation important?",
+          "back": "Charging can create gas hazards, so ventilation and ignition-source control are needed.",
+          "sources": [
+            "S6"
+          ]
+        }
+      ],
+      "quiz_items": [
+        {
+          "id": "auto106-q-020",
+          "type": "multiple-choice",
+          "question": "Which practice reduces battery charging risk?",
+          "choices": [
+            "Use PPE and ventilation",
+            "Create sparks near the battery",
+            "Lean over the battery",
+            "Short the terminals with a tool"
+          ],
+          "answer": "Use PPE and ventilation",
+          "explanation": "Battery charging safety includes ventilation, PPE, and ignition-source control.",
+          "sources": [
+            "S6"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": "akb-kp-042-wear-appropriate-ppe-around-batteries-and-avoid-leaning-over-batteries-during-ch",
+      "legacy_ids": {
+        "auto106": "KP-042"
+      },
+      "title": "Wear appropriate PPE around batteries and avoid leaning over batteries during charging or testing",
+      "summary": "Wear appropriate PPE around batteries and avoid leaning over batteries during charging or testing.",
+      "category": "safety",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S6",
+          "title": "OSHA eTool, Powered Industrial Trucks: Charging Batteries",
+          "url": "https://www.osha.gov/etools/powered-industrial-trucks/operating-the-forklift/charging-batteries",
+          "type": "public-safety-reference"
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-029",
+          "front": "What is a short-circuit safety risk around batteries?",
+          "back": "A tool or conductor across terminals can cause very high current and heat/arcing.",
+          "sources": [
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "quiz_items": []
+    },
+    {
+      "concept_id": "akb-kp-043-disconnecting-probing-or-jumping-circuits-without-understanding-the-diagram-can-",
+      "legacy_ids": {
+        "auto106": "KP-043"
+      },
+      "title": "Disconnecting, probing, or jumping circuits without understanding the diagram can damage modules or cause shorts",
+      "summary": "Disconnecting, probing, or jumping circuits without understanding the diagram can damage modules or cause shorts.",
+      "category": "safety",
+      "related_courses": [
+        "AUTO106",
+        "AUTO151",
+        "AUTO137"
+      ],
+      "prerequisites": [],
+      "source_links": [
+        {
+          "source_id": "S5",
+          "title": "OpenStax College Physics 2e, 20.6 Electric Hazards and the Human Body",
+          "url": "https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body",
+          "type": "open-textbook"
+        },
+        {
+          "source_id": "S8",
+          "title": "Toyota/Lexus Technical Training, Electrical Circuit Diagnosis Course 623 public PDF mirror",
+          "url": "https://www.autoshop101.com/forms/h6.pdf",
+          "type": "manufacturer-training-mirror",
+          "note": "Mirror availability should be rechecked before treating as canonical."
+        }
+      ],
+      "flashcards": [
+        {
+          "id": "auto106-fc-030",
+          "front": "Why can careless probing damage vehicle modules?",
+          "back": "Incorrect probing or jumping can short circuits, spread voltage to the wrong path, or damage terminals/modules.",
+          "sources": [
+            "S5",
+            "S8"
+          ]
+        }
+      ],
+      "quiz_items": []
+    }
+  ]
+}

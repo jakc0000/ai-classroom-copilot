@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>登录 · AI Classroom Copilot</title>
+    <link rel="stylesheet" href="/styles.css?v=20260702-speed-ui-2" />
+  </head>
+  <body class="login-page">
+    <main class="login-shell">
+      <section class="login-card">
+        <div class="login-card-top">
+          <p class="login-eyebrow">AI Classroom Copilot</p>
+          <button class="language-toggle" id="languageToggle" type="button">English</button>
+        </div>
+        <h1 data-i18n="loginTitle">登录</h1>
+        <p class="login-copy" data-i18n="loginCopy">使用课堂账号打开实时助手。</p>
+        <form id="loginForm" class="login-form">
+          <label>
+            <span data-i18n="username">用户名</span>
+            <input id="usernameInput" autocomplete="username" />
+          </label>
+          <label>
+            <span data-i18n="password">密码</span>
+            <input id="passwordInput" autocomplete="current-password" type="password" />
+          </label>
+          <button type="submit" id="loginBtn" data-i18n="loginButton">登录</button>
+          <p class="login-error" id="loginError" role="alert"></p>
+        </form>
+      </section>
+    </main>
+    <script src="/login.js?v=20260702-speed-ui-2"></script>
+  </body>
+</html>

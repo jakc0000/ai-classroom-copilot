@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Classroom Copilot</title>
+    <link rel="stylesheet" href="/styles.css?v=20260703-google-mode-1" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1 data-i18n="appTitle">AI Classroom Copilot</h1>
+          <p data-i18n="appSubtitle">Live classroom translation and study assistant</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="language-toggle" id="languageToggle" type="button">中文</button>
+          <button class="logout-button" id="logoutBtn" type="button" data-i18n="logout">Logout</button>
+          <div class="user-pill" id="userPill" hidden>
+            <span data-i18n="currentUser">User</span>: <strong id="currentUserName"></strong>
+            <span class="credit-divider">·</span>
+            <span data-i18n="credits">Credits</span>: <strong id="currentCredits">0</strong>
+          </div>
+          <div class="status" id="status">Not started</div>
+        </div>
+      </header>
+
+      <nav class="page-tabs" aria-label="Main sections">
+        <a class="page-tab active" href="/" data-i18n="tabClassroom">课堂</a>
+        <a class="page-tab" href="/usage.html" target="_blank" rel="noopener" data-i18n="tabTokenUsage">积分用量</a>
+        <a class="page-tab" href="/libraries.html" target="_blank" rel="noopener" data-i18n="tabLibraries">资料库</a>
+        <a class="page-tab admin-only" href="/admin.html" target="_blank" rel="noopener" data-i18n="tabAdmin" hidden>管理员</a>
+      </nav>
+
+      <section class="controls">
+        <label>
+          <span data-i18n="courseLabel">Course</span>
+          <select id="courseInput">
+            <option value="free" data-i18n="courseFree" selected>自由</option>
+            <option value="automotive_ev" data-i18n="courseAutomotiveEv">Automotive EV</option>
+          </select>
+        </label>
+        <label>
+          <span data-i18n="lessonTitleLabel">Lesson title</span>
+          <input id="titleInput" value="Live Lesson" />
+        </label>
+        <button id="startLessonBtn" data-i18n="startLesson">Start Lesson</button>
+        <button id="micBtn" data-i18n="startMic" disabled>Start Mic</button>
+        <button id="endLessonBtn" data-i18n="endLesson" disabled>End Lesson</button>
+        <label class="mode-control">
+          <span data-i18n="audioModeLabel">模式</span>
+          <select id="audioModeInput">
+            <option value="chunk" data-i18n="audioModeChunk">普通切片</option>
+            <option value="realtime" data-i18n="audioModeRealtime">Realtime</option>
+            <option value="google" data-i18n="audioModeGoogle">谷歌模式</option>
+          </select>
+          <small data-i18n="audioModeHint">选择当前课堂音频/翻译模式。</small>
+        </label>
+        <label class="draft-translation-toggle realtime-only" hidden>
+          <input id="draftTranslationInput" type="checkbox" />
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span class="realtime-toggle-text">
+            <span data-i18n="draftTranslationLabel">Draft 中文翻译</span>
+            <small data-i18n="draftTranslationHint">开启后，Realtime 会先显示临时中文草稿。</small>
+          </span>
+        </label>
+        <label class="slice-control chunk-only">
+          <span data-i18n="sentenceSensitivityLabel">断句灵敏度</span>
+          <div class="slice-control-body">
+            <div class="range-row">
+              <span class="range-caption" data-i18n="sentenceSensitivityStable">稳定</span>
+              <input id="slicePauseInput" type="range" min="100" max="1000" step="50" value="700" />
+              <span class="range-caption" data-i18n="sentenceSensitivityResponsive">灵敏</span>
+            </div>
+            <small data-i18n="sentenceSensitivityHint">越灵敏字幕更快，越稳定句子更完整。</small>
+          </div>
+        </label>
+        <div class="google-mode-note google-only" hidden data-i18n="googleModeNote">
+          Google Speech + Google Translate live draft + OpenAI final
+        </div>
+        <label class="google-level-toggle google-only" hidden>
+          <span class="range-caption" data-i18n="googleLevelLite">Lite / Economy</span>
+          <input id="googleModeLevelInput" type="range" min="0" max="1" step="1" value="1" />
+          <span class="range-caption" data-i18n="googleLevelFull">Full / Quality</span>
+        </label>
+        <div class="google-cost-note google-only" id="googleCostNote" hidden data-i18n="googleCostWaiting">
+          Waiting for Google cost data
+        </div>
+        <div class="audio-health" id="audioHealth" data-i18n="audioIdle">Audio idle</div>
+      </section>
+
+      <section class="workspace">
+        <section class="captions">
+          <div class="panel-heading">
+            <h2 data-i18n="liveCaptions">Live Captions</h2>
+            <span id="sessionLabel"></span>
+          </div>
+          <div id="captionList" class="caption-list empty">
+            <span data-i18n="emptyCaptions">Start a lesson, then start the microphone.</span>
+          </div>
+          <div class="language-direction">
+            <label>
+              <span data-i18n="sourceLanguageLabel">源语言</span>
+              <select id="sourceLanguageInput">
+                <option value="en" data-i18n="langEnglish" selected>English</option>
+                <option value="zh" data-i18n="langChinese">中文</option>
+                <option value="es" data-i18n="langSpanish">Español</option>
+                <option value="ja" data-i18n="langJapanese">日本語</option>
+                <option value="ko" data-i18n="langKorean">한국어</option>
+                <option value="fr" data-i18n="langFrench">Français</option>
+                <option value="de" data-i18n="langGerman">Deutsch</option>
+              </select>
+            </label>
+            <span class="language-arrow">→</span>
+            <label>
+              <span data-i18n="targetLanguageLabel">目标语言</span>
+              <select id="targetLanguageInput">
+                <option value="zh" data-i18n="langChinese" selected>中文</option>
+                <option value="en" data-i18n="langEnglish">English</option>
+                <option value="es" data-i18n="langSpanish">Español</option>
+                <option value="ja" data-i18n="langJapanese">日本語</option>
+                <option value="ko" data-i18n="langKorean">한국어</option>
+                <option value="fr" data-i18n="langFrench">Français</option>
+                <option value="de" data-i18n="langGerman">Deutsch</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <aside class="chat">
+          <h2 data-i18n="aiChat">AI Chat</h2>
+          <div id="chatList" class="chat-list"></div>
+          <form id="chatForm" class="chat-form">
+            <input id="questionInput" data-i18n-placeholder="questionPlaceholder" placeholder="Ask about this lesson..." disabled />
+            <button id="sendBtn" data-i18n="send" disabled>Send</button>
+          </form>
+          <section class="summary-history-panel">
+            <div class="panel-heading compact">
+              <h3 data-i18n="summaryHistory">Summary History</h3>
+            </div>
+            <div id="summaryHistory" class="summary-history empty" data-i18n="noSummaryHistory">No summaries yet.</div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="bottom-tools">
+        <label class="upload">
+          <span data-i18n="screenshotOcr">Upload image</span>
+          <input type="file" id="imageInput" accept="image/*" disabled />
+        </label>
+        <label class="upload upload-mode">
+          <span data-i18n="uploadMethod">Upload method</span>
+          <select id="uploadModeSelect" disabled>
+            <option value="local" data-i18n="localUpload">Local upload</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="summary">
+        <div class="summary-heading">
+          <h2 data-i18n="lessonSummary">Lesson Summary</h2>
+          <button id="summaryBtn" class="summary-action" data-i18n="generateSummary" disabled>Summary</button>
+        </div>
+        <pre id="summaryOutput" data-i18n="noSummary">No summary yet.</pre>
+      </section>
+    </main>
+
+    <script src="/app.js?v=20260703-google-mode-1"></script>
+  </body>
+</html>

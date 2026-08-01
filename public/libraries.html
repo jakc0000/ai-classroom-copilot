@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>资料库 · AI Classroom Copilot</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="usage-page">
+      <header class="usage-header">
+        <div>
+          <h1>资料库</h1>
+          <p>管理你可以使用的课程资料库。</p>
+        </div>
+        <div class="usage-actions">
+          <a class="page-tab" href="/">课堂</a>
+          <a class="page-tab" href="/usage.html">积分用量</a>
+          <a class="page-tab admin-only" href="/admin.html" hidden>管理员</a>
+          <button id="logoutBtn" type="button">退出</button>
+        </div>
+      </header>
+
+      <section class="usage-card">
+        <h2>我的资料库</h2>
+        <div id="libraryStatus" class="status">加载中...</div>
+        <div id="libraryList" class="library-list"></div>
+      </section>
+    </main>
+    <script src="/libraries.js"></script>
+  </body>
+</html>

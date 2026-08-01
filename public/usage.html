@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>积分用量 · AI Classroom Copilot</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1 data-i18n="usageTitle">积分用量</h1>
+          <p data-i18n="usageSubtitle">查看本节课、今天、本周、本月和历史总计的积分消耗。</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="language-toggle" id="languageToggle" type="button">中文</button>
+          <button class="logout-button" id="logoutBtn" type="button" data-i18n="logout">Logout</button>
+          <div class="user-pill" id="userPill" hidden><span data-i18n="currentUser">User</span>: <strong id="currentUserName"></strong></div>
+          <div class="status" id="usageStatus" data-i18n="loading">Loading...</div>
+        </div>
+      </header>
+
+      <nav class="page-tabs" aria-label="Main sections">
+        <a class="page-tab" href="/" data-i18n="tabClassroom">课堂</a>
+        <a class="page-tab active" href="/usage.html" data-i18n="tabPointsUsage">积分用量</a>
+        <a class="page-tab" href="/libraries.html" data-i18n="tabLibraries">资料库</a>
+        <a class="page-tab admin-only" href="/admin.html" data-i18n="tabAdmin" hidden>管理员</a>
+      </nav>
+
+      <section class="usage-grid">
+        <article class="usage-card">
+          <span data-i18n="thisLesson">This Lesson</span>
+          <strong id="lessonCredits">0</strong>
+          <small id="lessonCalls">0 calls</small>
+          <small data-i18n="pointsUnit">积分</small>
+        </article>
+        <article class="usage-card">
+          <span data-i18n="today">Today</span>
+          <strong id="todayCredits">0</strong>
+          <small id="todayCalls">0 calls</small>
+          <small data-i18n="pointsUnit">积分</small>
+        </article>
+        <article class="usage-card">
+          <span data-i18n="thisWeek">This Week</span>
+          <strong id="weekCredits">0</strong>
+          <small id="weekCalls">0 calls</small>
+          <small data-i18n="pointsUnit">积分</small>
+        </article>
+        <article class="usage-card">
+          <span data-i18n="thisMonth">This Month</span>
+          <strong id="monthCredits">0</strong>
+          <small id="monthCalls">0 calls</small>
+          <small data-i18n="pointsUnit">积分</small>
+        </article>
+        <article class="usage-card">
+          <span data-i18n="allHistory">All History</span>
+          <strong id="allCredits">0</strong>
+          <small id="allCalls">0 calls</small>
+          <small data-i18n="pointsUnit">积分</small>
+        </article>
+      </section>
+
+      <section class="summary">
+        <h2 data-i18n="pointsBreakdown">积分拆分</h2>
+        <div class="usage-table-wrap">
+          <table class="usage-table">
+            <thead>
+              <tr>
+                <th data-i18n="feature">Feature</th>
+                <th data-i18n="points">积分</th>
+                <th data-i18n="percent">Percent</th>
+                <th data-i18n="callsLabel">Calls</th>
+              </tr>
+            </thead>
+            <tbody id="breakdownRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="summary">
+        <h2 data-i18n="recentPointEvents">最近积分记录</h2>
+        <div class="usage-table-wrap">
+          <table class="usage-table">
+            <thead>
+              <tr>
+                <th data-i18n="time">Time</th>
+                <th data-i18n="feature">Feature</th>
+                <th data-i18n="task">Task</th>
+                <th data-i18n="soul">Soul</th>
+                <th data-i18n="tier">Tier</th>
+                <th data-i18n="points">积分</th>
+              </tr>
+            </thead>
+            <tbody id="usageRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="/usage.js"></script>
+  </body>
+</html>

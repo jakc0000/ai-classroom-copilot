@@ -1,0 +1,18 @@
+{
+  "name": "ai-classroom-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:smoke": "node tests/faithful-caption-smoke.mjs && node tests/context-merge-smoke.mjs && node tests/google-mode-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google-cloud/speech": "^7.5.0",
+    "ws": "^8.21.0"
+  }
+}

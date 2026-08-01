@@ -1,0 +1,9 @@
+{
+  "tier": "standard",
+  "provider": "openai",
+  "model": "gpt-4.1-mini",
+  "max_tokens": 4000,
+  "cost_level": 2,
+  "speed": "balanced",
+  "use_cases": ["lesson_summary", "homework_explanation", "diagnostic_walkthrough"]
+}
